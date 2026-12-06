@@ -52,10 +52,10 @@ export function SpaceShootaPlayer() {
               WEB DEMO
             </span>
             <a
-              href="/games/spaceshoota/SupaShootav5.apk"
-              download="SupaShootav5.apk"
-              title="Pobierz SupaShootav5.apk (Android)"
-              aria-label="Pobierz APK SupaShootav5.apk"
+              href="/games/spaceshoota/SupaShootav6.apk"
+              download="SupaShootav6.apk"
+              title="Pobierz SupaShootav6.apk (Android)"
+              aria-label="Pobierz APK SupaShootav6.apk"
               className="inline-flex shrink-0 items-center gap-1 rounded-full border border-emerald-400/40 bg-emerald-400/15 px-2.5 py-0.5 font-mono text-[10px] font-semibold tracking-wider text-emerald-200 transition-colors hover:border-emerald-300/70 hover:bg-emerald-400/25 sm:text-[11px]"
             >
               <Download className="h-3 w-3 shrink-0" />

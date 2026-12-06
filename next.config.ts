@@ -24,10 +24,10 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: "/games/spaceshoota/SupaShootav5.apk",
+        source: "/games/spaceshoota/SupaShootav6.apk",
         headers: [
           { key: "Content-Type", value: "application/vnd.android.package-archive" },
-          { key: "Content-Disposition", value: 'attachment; filename="SupaShootav5.apk"' },
+          { key: "Content-Disposition", value: 'attachment; filename="SupaShootav6.apk"' },
           { key: "Cache-Control", value: "public, max-age=0, must-revalidate" },
         ],
       },
